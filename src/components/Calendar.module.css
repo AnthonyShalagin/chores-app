@@ -1,0 +1,106 @@
+.container {
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Override react-big-calendar styles for Outlook-like appearance */
+.container :global(.rbc-calendar) {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.container :global(.rbc-header) {
+  padding: 10px 4px;
+  font-weight: 600;
+  font-size: 12px;
+  color: #555;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.container :global(.rbc-month-view) {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.container :global(.rbc-day-bg) {
+  background: white;
+}
+
+.container :global(.rbc-day-bg + .rbc-day-bg) {
+  border-left: 1px solid #e8e8e8;
+}
+
+.container :global(.rbc-off-range-bg) {
+  background: #fafafa;
+}
+
+.container :global(.rbc-today) {
+  background: #f0f7ff;
+}
+
+.container :global(.rbc-date-cell) {
+  padding: 4px 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+.container :global(.rbc-date-cell.rbc-off-range) {
+  color: #aaa;
+}
+
+.container :global(.rbc-date-cell.rbc-now) {
+  font-weight: 600;
+  color: #4A90D9;
+}
+
+.container :global(.rbc-event) {
+  cursor: pointer;
+}
+
+.container :global(.rbc-event:hover) {
+  opacity: 0.9;
+}
+
+.container :global(.rbc-toolbar) {
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.container :global(.rbc-toolbar button) {
+  background: white;
+  border: 1px solid #ddd;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.container :global(.rbc-toolbar button:hover) {
+  background: #f5f5f5;
+}
+
+.container :global(.rbc-toolbar button.rbc-active) {
+  background: #4A90D9;
+  color: white;
+  border-color: #4A90D9;
+}
+
+.container :global(.rbc-toolbar-label) {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.container :global(.rbc-show-more) {
+  color: #4A90D9;
+  font-size: 12px;
+}
+
+.container :global(.rbc-overlay) {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 8px;
+}
